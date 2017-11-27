@@ -29,9 +29,12 @@ returnが無い、もしくはreturnにnilを渡した場合だけ、互換動�
     SetVariable(変数名,値)
 変数名に指定した里々の変数に値を設定します。
 ## ExecuteSatori
- ExecuteSatori(文字列)
+    ExecuteSatori(文字列)
 文字列に指定した里々スクリプトを実行します。<br>
 「＄」や「＠」などの行単位で使われる命令は使えません。
+## GetSatoriDir
+    GetSatoriDir()
+末尾に\のついた里々のベースパス、ghost/masterフォルダの絶対パスを返します。
 # 里々からLuaを呼び出す
 ## lua関数で呼び出す 
 この里々の関数でLuaの関数を呼び出すことができます。
