@@ -89,5 +89,5 @@ Referenceの値はOnSecondChangeと同じです。
 # ダウンロード
 里々CK DLL のみの配信となります。ssuは特に変更を加えていないため必要であれば整備班カスタムのものを使うと良いでしょう。
 
-    里々CK バージョン 007 (内部里々バージョン Mc159-4)
+    里々CK バージョン 008 (内部里々バージョン Mc159-6)
 http://nanachi.sakura.ne.jp/ghost/satorick.zip
