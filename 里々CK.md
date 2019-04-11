@@ -103,10 +103,14 @@ Referenceの値はOnSecondChangeと同じです。
 里々CK DLL のみの配信となります。ssuは特に変更を加えていないため必要であれば整備班カスタムのものを使うと良いでしょう。
 
     里々CK バージョン 009 (内部里々バージョン Mc159-6)
-http://nanachi.sakura.ne.jp/ghost/satorick.zip
+https://nanachi.sakura.ne.jp/ghost/satorick.zip
 
 ## リリースノート
 里々CK 009 から書き始めたのでそれ以前のはご容赦ください。
+
+### 里々CK 010
+
+* タグ検索記法で２つ以上タグが指定してあるトークがヒットしていなかった問題を修正。
 
 ### 里々CK 009
 
